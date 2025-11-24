@@ -1,4 +1,4 @@
-# **Grafo_SocialGraph**
+# **Social Graph**
 
 ## **Alunos**
 
@@ -48,4 +48,3 @@ python3 main.py
 O projeto demonstra que os conceitos de grafos permitem modelar relações complexas de forma simples e eficiente.
 A implementação valida a utilidade do **BFS** para explorar redes, identificar caminhos e compreender a estrutura da conectividade.
 
-A abordagem utilizada é suficiente para fins educacionais, mas extensões futuras poderiam incluir pesos, centralidade, componentes fortemente conexas, visualizações gráficas ou algoritmos mais avançados.
