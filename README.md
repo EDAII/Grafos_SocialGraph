@@ -1,36 +1,51 @@
-# Repositório Template
-Repositório de Template para os projetos da disciplina 
-```
-Nome do Repositório (Apague este tópico)
-  O nome do repositório deve seguir o padrão <TemaProjeto>_<Nome Projeto>.
-  O nome do projeto deve representar o que foi implementado no mesmo (Ex:
-  Game xyz, Implementações Otimizadas de Algoritmos, Aplicativo xpto)
+# **Grafo_SocialGraph**
 
-Os temas de projeto são:  
- - Busca - Algoritmos de busca  
- - Ord_quad - Algoritmos de ordenação O(n²)  
- - Ord_nlogn - Algoritmos de ordenação O(n*log(n))  
- - Arv - Algoritmos de manipulação de Árvores  
- - Grafo - Algoritmos de manipulação de Grafos  
- 
- Ex: Busca_ConcorrenteDaGoogle
+## **Alunos**
+
+| Matrícula | Nome                     |
+| --------- | ------------------------ |
+| 202017521 | Algusto Rodrigues Caldas |
+
+---
+
+## **Descrição do projeto**
+
+O projeto **Social Graph** consiste em uma demonstração prática dos **conceitos fundamentais de grafos** aplicados a uma rede social fictícia.
+
+A aplicação implementa um grafo não direcionado onde cada usuário é representado como um vértice e cada amizade representa uma aresta. O foco do trabalho é ilustrar, de forma didática:
+
+* a modelagem de grafos usando listas de adjacência,
+* a manipulação dinâmica desses grafos,
+* e a aplicação do algoritmo de **Busca em Largura (BFS)** com logs detalhados.
+
+A aplicação inclui operações típicas de redes sociais, como criação de usuários, criação de conexões, listagem de vizinhos e inspeção do grafo, servindo como uma ferramenta educativa para visualizar como grafos funcionam na prática.
+
+---
+
+## **Guia de instalação**
+
+### **Dependências do projeto**
+
+* Python **3.10** ou superior
+* Nenhuma biblioteca externa é necessária
+
+### **Como executar o projeto**
+
+Após clonar o repositório, abra o terminal dentro da pasta **Grafos_SocialGraph** e execute:
+
 ```
-## Alunos  
-| Matrícula | Nome |  
-|-----------------------|---------------------|  
-| xx/xxxxxxx | xxxx xxxx xxxxx |  
-| xx/xxxxxxx | xxxx xxxx xxxxx |  
-## Descrição do projeto
-Aqui você deve dizer o objetivo deste projeto e o que realmente foi feito neste repositório.
-## Guia de instalação
-Aqui devem estar descritas as dependências do projeto (versões de linguagens e ferramentas) e as instruções necessárias para executar o projeto. 
-### Dependências do projeto
-### Como executar o projeto
-## Capturas de tela
-Neste tópico você deve adicionar imagens do funcionamento do projeto.  
- - As imagens devem ser salvas no repositório.
- - Imagens salvas em domínios eternos tendem a ficar indisponíveis e devem ser evitadas.   
-## Conclusões
-Aqui você diz se o algoritmo utilizado foi útil, se tem limitações, etc.
-## Referências
-Caso tenha utilizado algum agoritmo como base, citar o mesmo devidamente para  evitar quaisquer denuncias de plágio.
+python3 main.py
+```
+
+---
+
+## **Apresentação**
+
+[![Thumbnail do Vídeo](assets/thumb.png)](https://youtu.be/9_rwg5JZQPs?si=k0pgsGF-OgLNO8xk)
+
+## **Conclusões**
+
+O projeto demonstra que os conceitos de grafos permitem modelar relações complexas de forma simples e eficiente.
+A implementação valida a utilidade do **BFS** para explorar redes, identificar caminhos e compreender a estrutura da conectividade.
+
+A abordagem utilizada é suficiente para fins educacionais, mas extensões futuras poderiam incluir pesos, centralidade, componentes fortemente conexas, visualizações gráficas ou algoritmos mais avançados.
